@@ -59,7 +59,7 @@ The underside of the **PEPS** board has a convenient quick lookup of all the Ras
 Our STEM SDK boards and accessories are available from our online shop on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
