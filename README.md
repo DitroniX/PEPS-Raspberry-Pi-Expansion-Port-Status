@@ -55,11 +55,10 @@ The underside of the **PEPS** board has a convenient quick lookup of all the Ras
 
 ## **Purchase**
 
+Check the DitroniX website for PEPS boards, kit options and compatible accessories. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
-
-
-Our STEM SDK boards and accessories are available from our online shop on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 ## **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
