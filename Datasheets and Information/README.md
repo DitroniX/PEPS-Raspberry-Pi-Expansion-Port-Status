@@ -1,48 +1,35 @@
-## PEPS Raspberry Pi Expansion Port Status Monitor
+# PEPS datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[PEPS documentation](https://ditronix.github.io/projects/peps/) · [Certification](../Certification/README.md)
+
+## Board graphics and illustrations
+
+- [ESPuno Pi Zero with PEPS Status Monitor](ESPuno%20Pi%20Zero%20with%20PEPS%20Status%20Monitor.png)
+- [ESPuno Pi Zero with PGEZ PCA9671 Port Expander](ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg)
+- [PEPS - Raspberry Pi Expansion Port Status GPIO Monitor - KickStarter](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor%20-%20KickStarter.jpg)
+- [PEPS - Raspberry Pi Expansion Port Status GPIO Monitor](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor.jpg)
+- [PEPS on a Raspberry Pi](PEPS%20on%20a%20Raspberry%20Pi.jpg)
+- [PEPS Quick Reference](PEPS%20Quick%20Reference.jpg)
+- [PEPS Raspberry Pi Expansion Port Status Board](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20Board.jpg)
+- [PEPS Raspberry Pi Expansion Port Status with Headers](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20with%20Headers.jpg)
+- [PEPS Stacked on IPEM PiHat](PEPS%20Stacked%20on%20IPEM%20PiHat.jpg)
+
+## Other documents and files
+
+- [PEPS Video Test](PEPS%20Video%20Test.mp4)
+
+## Repository notes
+
+#### PEPS Raspberry Pi Expansion Port Status Monitor
 
 ------------
 
 This folder contains applicable datasheets and design information.
 
+---
 
-
-
-## **Further Information**
-
-Additional information, and other technical details on this project, may be found in the related repository pages.
-
-**Repository Folders**
-
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
-
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · PEPS
