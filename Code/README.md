@@ -66,3 +66,6 @@ This tree lists the firmware and example areas in this repository.
 Code/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/wiki/Board-Devices-and-Functions)
