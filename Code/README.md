@@ -1,5 +1,15 @@
 ## PEPS Raspberry Pi Expansion Port Status Monitor
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **PEPS**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/peps/) · [Board devices](https://docs.ditronix.net/projects/peps/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/peps/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/discussions)
+<!-- /ditronix-guide-links -->
+
 <!-- ditronix-code-index -->
 ## Example index
 
