@@ -43,3 +43,19 @@ This folder contains applicable datasheets and design information.
 ---
 
 DitroniX · STEM technology for the community · PEPS
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="ESPuno%20Pi%20Zero%20with%20PEPS%20Status%20Monitor.png" alt="ESPuno Pi Zero with PEPS Status Monitor" width="180" loading="lazy">](ESPuno%20Pi%20Zero%20with%20PEPS%20Status%20Monitor.png)<br>[ESPuno Pi Zero with PEPS Status Monitor.png](ESPuno%20Pi%20Zero%20with%20PEPS%20Status%20Monitor.png) | [<img src="ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg" alt="ESPuno Pi Zero with PGEZ PCA9671 Port Expander" width="180" loading="lazy">](ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg)<br>[ESPuno Pi Zero with PGEZ PCA9671 Port Expander.jpg](ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg) | [<img src="PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor%20-%20KickStarter.jpg" alt="PEPS - Raspberry Pi Expansion Port Status GPIO Monitor - KickStarter" width="180" loading="lazy">](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor%20-%20KickStarter.jpg)<br>[PEPS - Raspberry Pi Expansion Port Status GPIO Monitor - KickStarter.jpg](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor%20-%20KickStarter.jpg) |
+| [<img src="PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor.jpg" alt="PEPS - Raspberry Pi Expansion Port Status GPIO Monitor" width="180" loading="lazy">](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor.jpg)<br>[PEPS - Raspberry Pi Expansion Port Status GPIO Monitor.jpg](PEPS%20-%20Raspberry%20Pi%20Expansion%20Port%20Status%20GPIO%20Monitor.jpg) | [<img src="PEPS%20on%20a%20Raspberry%20Pi.jpg" alt="PEPS on a Raspberry Pi" width="180" loading="lazy">](PEPS%20on%20a%20Raspberry%20Pi.jpg)<br>[PEPS on a Raspberry Pi.jpg](PEPS%20on%20a%20Raspberry%20Pi.jpg) | [<img src="PEPS%20Quick%20Reference.jpg" alt="PEPS Quick Reference" width="180" loading="lazy">](PEPS%20Quick%20Reference.jpg)<br>[PEPS Quick Reference.jpg](PEPS%20Quick%20Reference.jpg) |
+| [<img src="PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20Board.jpg" alt="PEPS Raspberry Pi Expansion Port Status Board" width="180" loading="lazy">](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20Board.jpg)<br>[PEPS Raspberry Pi Expansion Port Status Board.jpg](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20Board.jpg) | [<img src="PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20with%20Headers.jpg" alt="PEPS Raspberry Pi Expansion Port Status with Headers" width="180" loading="lazy">](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20with%20Headers.jpg)<br>[PEPS Raspberry Pi Expansion Port Status with Headers.jpg](PEPS%20Raspberry%20Pi%20Expansion%20Port%20Status%20with%20Headers.jpg) | [<img src="PEPS%20Stacked%20on%20IPEM%20PiHat.jpg" alt="PEPS Stacked on IPEM PiHat" width="180" loading="lazy">](PEPS%20Stacked%20on%20IPEM%20PiHat.jpg)<br>[PEPS Stacked on IPEM PiHat.jpg](PEPS%20Stacked%20on%20IPEM%20PiHat.jpg) |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
