@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **PEPS**. Choose an example
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/peps/) · [Board devices](https://docs.ditronix.net/projects/peps/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/peps/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/discussions)
+[Project overview](https://docs.ditronix.net/projects/peps/) · [Board devices](https://docs.ditronix.net/projects/peps/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/peps/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/peps/Updates) · [Discussions](https://github.com/DitroniX/PEPS-Raspberry-Pi-Expansion-Port-Status/discussions)
 <!-- /ditronix-guide-links -->
 
 <!-- ditronix-code-index -->
